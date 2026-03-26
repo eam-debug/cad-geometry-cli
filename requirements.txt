@@ -1,0 +1,21 @@
+# Core ML
+torch==2.7.0
+torchvision==0.22.0
+
+# 3D geometry
+trimesh==4.6.3
+scipy==1.16.0          # required by trimesh for voxelization
+
+# Image handling / rendering
+Pillow==11.2.1
+matplotlib==3.10.1
+
+# CLI / utilities
+numpy==2.2.4
+
+# Testing
+pytest==8.3.5
+pytest-cov==6.1.0
+
+# Optional: STEP file support (pip install not supported — use conda):
+#   conda install -c conda-forge pythonocc-core
